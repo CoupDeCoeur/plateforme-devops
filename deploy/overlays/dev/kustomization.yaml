@@ -7,4 +7,4 @@ resources:
 images:
 - name: api
   newName: ghcr.io/coupdecoeur/api
-  newTag: d09143a2
+  newTag: 1c6611f0
